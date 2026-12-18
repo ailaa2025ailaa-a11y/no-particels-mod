@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "jaafar_no_particles",
+  "version": "${version}",
+  "name": "JAFAAR NO PARTICLES",
+  "description": "Client-side particle suppression with a toggle key.",
+  "authors": ["Jaafar"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.jaafar.noparticles.JaafarNoParticles"]
+  },
+  "mixins": ["jaafar-no-particles.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
